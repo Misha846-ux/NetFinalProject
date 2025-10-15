@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FootballTCPServer", "FootballTCPServer\FootballTCPServer.csproj", "{CC8529A8-B0B2-4FE3-8EF0-6009F71AB67B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FootballTCPClient", "FootballTCPClient\FootballTCPClient.csproj", "{D3711893-A6C5-4953-BBB3-9E58876EAAC3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CC8529A8-B0B2-4FE3-8EF0-6009F71AB67B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CC8529A8-B0B2-4FE3-8EF0-6009F71AB67B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CC8529A8-B0B2-4FE3-8EF0-6009F71AB67B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CC8529A8-B0B2-4FE3-8EF0-6009F71AB67B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D3711893-A6C5-4953-BBB3-9E58876EAAC3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3711893-A6C5-4953-BBB3-9E58876EAAC3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3711893-A6C5-4953-BBB3-9E58876EAAC3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3711893-A6C5-4953-BBB3-9E58876EAAC3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F324A087-0DCC-41D8-AAE6-CF5914AE9794}
+	EndGlobalSection
+EndGlobal
